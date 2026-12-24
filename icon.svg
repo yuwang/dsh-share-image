@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Share as image">
+  <defs>
+    <linearGradient id="dsh-share-image-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5b7cff"/>
+      <stop offset="1" stop-color="#3450d4"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#dsh-share-image-bg)"/>
+  <rect x="13" y="24" width="27" height="23" rx="5" fill="none" stroke="#ffffff" stroke-width="3"/>
+  <circle cx="21" cy="31.5" r="2.6" fill="#ffffff"/>
+  <path d="M16.5 42.5l7-7 4.5 4.5 4-4 6.5 6.5" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M41 13h9v9" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M50 13l-8.5 8.5" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+</svg>

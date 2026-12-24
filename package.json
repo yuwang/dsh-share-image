@@ -1,0 +1,59 @@
+{
+  "name": "dsh-share-image",
+  "version": "0.1.0",
+  "description": "Share selected messages or a whole conversation as PNG images in DeepSeek Harness.",
+  "license": "MIT",
+  "author": "Yu Wang",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yuwang/dsh-share-image.git"
+  },
+  "homepage": "https://github.com/yuwang/dsh-share-image#readme",
+  "bugs": {
+    "url": "https://github.com/yuwang/dsh-share-image/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "dsh-plugin",
+    "share",
+    "image",
+    "export",
+    "png",
+    "conversation"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --check index.js && node --check client.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-chat"
+      ]
+    }
+  }
+}

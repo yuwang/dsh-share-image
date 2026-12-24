@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Share conversation as image",
+    "description": "From the conversation header, turn selected messages or the whole conversation into shareable PNG images with light or dark styling, optional thinking and tool calls, download, and clipboard copy."
+  }
+}
